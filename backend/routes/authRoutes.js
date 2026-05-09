@@ -5,7 +5,7 @@ const router = express.Router();
 const {
     registerUser,
     loginUser
-} = require('../controllers/authController');
+} = require('../controllers/authControllers');
  
  
 // REGISTER

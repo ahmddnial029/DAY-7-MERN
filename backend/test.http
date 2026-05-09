@@ -1,0 +1,62 @@
+### Register a new user
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Ahmad",
+  "email": "newtest23@mail.com",
+  "password": "password123"
+}
+
+### Login with existing user
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "newtest23@mail.com",
+  "password": "password123"
+}
+
+###
+
+### Create a diary entry
+POST http://localhost:5000/api/diaries
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZmVkYmIyZDBhYTRiOTA0NGViMmIzZiIsImlhdCI6MTc3ODMxMDA2NiwiZXhwIjoxNzgwOTAyMDY2fQ.Cvfn4k3tEqMazIhr43yWIzN5EfbrqAPPszr2HFj1bHM
+
+{
+  "title": "My first diary entry",
+  "content": "Today I set up the REST Client test file.",
+  "mood": "happy"
+}
+
+###
+
+### Get all diary entries
+GET http://localhost:5000/api/diaries
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZmVkYmIyZDBhYTRiOTA0NGViMmIzZiIsImlhdCI6MTc3ODMxMDA2NiwiZXhwIjoxNzgwOTAyMDY2fQ.Cvfn4k3tEqMazIhr43yWIzN5EfbrqAPPszr2HFj1bHM
+
+###
+
+### Get one diary entry by ID
+GET http://localhost:5000/api/diaries/PASTE_DIARY_ID_HERE
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZmVkYmIyZDBhYTRiOTA0NGViMmIzZiIsImlhdCI6MTc3ODMxMDA2NiwiZXhwIjoxNzgwOTAyMDY2fQ.Cvfn4k3tEqMazIhr43yWIzN5EfbrqAPPszr2HFj1bHM
+
+###
+
+### Update a diary entry
+PUT http://localhost:5000/api/diaries/PASTE_DIARY_ID_HERE
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZmVkYmIyZDBhYTRiOTA0NGViMmIzZiIsImlhdCI6MTc3ODMxMDA2NiwiZXhwIjoxNzgwOTAyMDY2fQ.Cvfn4k3tEqMazIhr43yWIzN5EfbrqAPPszr2HFj1bHM
+
+{
+  "title": "Updated entry title",
+  "content": "Updated entry content.",
+  "mood": "excited"
+}
+
+###
+
+### Delete a diary entry
+DELETE http://localhost:5000/api/diaries/PASTE_DIARY_ID_HERE
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZmVkYmIyZDBhYTRiOTA0NGViMmIzZiIsImlhdCI6MTc3ODMxMDA2NiwiZXhwIjoxNzgwOTAyMDY2fQ.Cvfn4k3tEqMazIhr43yWIzN5EfbrqAPPszr2HFj1bHM
